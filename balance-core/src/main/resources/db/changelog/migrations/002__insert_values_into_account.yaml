@@ -1,0 +1,36 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002
+      author: lucas
+      comment: Insere uma conta na tabela 'account'.
+      changes:
+        - insert:
+            tableName: account
+            columns:
+              - column:
+                  name: account_id
+                  value: "f549f186-9300-11f0-87e8-b608a349e02f"
+              - column:
+                  name: balance
+                  value: 1000.00
+              - column:
+                  name: created_at
+                  valueComputed: "CURRENT_TIMESTAMP"
+              - column:
+                  name: updated_at
+                  valueComputed: "CURRENT_TIMESTAMP"
+        - insert:
+            tableName: account
+            columns:
+              - column:
+                  name: account_id
+                  value: "f549f225-9300-11f0-87e8-b608a349e02f"
+              - column:
+                  name: balance
+                  value: 1500.00
+              - column:
+                  name: created_at
+                  valueComputed: "CURRENT_TIMESTAMP"
+              - column:
+                  name: updated_at
+                  valueComputed: "CURRENT_TIMESTAMP"
